@@ -1,79 +1,92 @@
 A/C,Type,MSN,Operator,Grounded,Export
-SE-RSC,A350-941,,SAS Airlines,False,10/12/2026 - 15:01
-SE-RSF,A350-941,,SAS Airlines,False,10/12/2026 - 15:01
-SE-RSE,A350-941,,SAS Airlines,False,10/12/2026 - 15:01
-B-322Y,A350-941,,Air China,False,10/12/2026 - 15:01
-B-322Z,A350-941,,Air China,False,10/12/2026 - 15:01
-G-VEVE,A350-1041,,Virgin Atlantic Airways,False,10/12/2026 - 15:01
-TC-LGG,A350-941,,Turkish Airlines,False,10/12/2026 - 15:01
-TC-LGD,A350-941,,Turkish Airlines,False,10/12/2026 - 15:01
-TC-LGA,A350-941,,Turkish Airlines,False,10/12/2026 - 15:01
-B-LRK,A350-941,70,Cathay Pacific,False,10/12/2026 - 15:01
-B-LRM,A350-941,75,Cathay Pacific,False,10/12/2026 - 15:01
-B-LRG,A350-941,53,Cathay Pacific,True,10/12/2026 - 15:01
-B-LRR,A350-941,119,Cathay Pacific,False,10/12/2026 - 15:01
-B-LRO,A350-941,93,Cathay Pacific,False,10/12/2026 - 15:01
-EC-NJM,A350-941,,Iberia Airlines,False,10/12/2026 - 15:01
-OH-LWH,A350-941,97,Finnair,False,10/12/2026 - 15:01
-OH-LWO,A350-941,,Finnair,False,10/12/2026 - 15:01
-OH-LWP,A350-941,,Finnair,False,10/12/2026 - 15:01
-F-HHAV,A350-941,82,Air Caraïbes,False,10/12/2026 - 15:01
-9V-SHB,A350-941,,Singapore Airlines,False,10/12/2026 - 15:01
-9V-SHS,A350-941,,Singapore Airlines,False,10/12/2026 - 15:01
-9V-SHV,A350-941,,Singapore Airlines,False,10/12/2026 - 15:01
-9V-SJA,A350-941,,Singapore Airlines,False,10/12/2026 - 15:01
-N504DN,A350-941,160,Delta Air Lines,False,10/12/2026 - 15:01
-HL8078,A350-941,94,Asiana Airlines,False,10/12/2026 - 15:01
-HL8079,A350-941,117,Asiana Airlines,False,10/12/2026 - 15:01
-N518DZ,A350-941,580,Delta Air Lines,False,10/12/2026 - 15:01
-B-18907,A350-941,105,China Airlines,False,10/12/2026 - 15:01
-B-30CW,A350-941,373,China Eastern Airlines,False,10/12/2026 - 15:01
-B-30F0,A350-941,,China Southern Airlines,False,10/12/2026 - 15:01
-F-HTYH,A350-941,488,Air France,False,10/12/2026 - 15:01
-F-HTYJ,A350-941,500,Air France,False,10/12/2026 - 15:01
-F-HTYB,A350-941,349,Air France,False,10/12/2026 - 15:01
-F-HTYD,A350-941,381,Air France,False,10/12/2026 - 15:01
-F-HTYF,A350-941,,Air France,False,10/12/2026 - 15:01
-B-LXD,A350-1041,,Cathay Pacific,False,10/12/2026 - 15:01
-B-LXG,A350-1041,,Cathay Pacific,False,10/12/2026 - 15:01
-B-LXL,A350-1041,306,Cathay Pacific,False,10/12/2026 - 15:01
-B-LXN,A350-1041,,Cathay Pacific,False,10/12/2026 - 15:01
-B-LXO,A350-1041,,Cathay Pacific,False,10/12/2026 - 15:01
-G-XWBI,A350-1041,,British Airways,True,10/12/2026 - 15:01
-A7-ANK,A350-1041,332,Qatar Airways,False,10/12/2026 - 15:01
-A7-ANH,A350-1041,,Qatar Airways,False,10/12/2026 - 15:01
-A7-ANO,A350-1041,,Qatar Airways,False,10/12/2026 - 15:01
-A7-ALT,A350-941,90,Qatar Airways,False,10/12/2026 - 15:01
-A7-ALS,A350-941,83,Qatar Airways,False,10/12/2026 - 15:01
-A7-ALL,A350-941,36,Qatar Airways,False,10/12/2026 - 15:01
-A7-ALM,A350-941,42,Qatar Airways,False,10/12/2026 - 15:01
-HS-THH,A350-941,142,Thai Airways,False,10/12/2026 - 15:01
-HS-THD,A350-941,95,Thai Airways,False,10/12/2026 - 15:01
-A7-ALB,A350-941,7,Qatar Airways,False,10/12/2026 - 15:01
-A7-AMK,A350-941,,Qatar Airways,False,10/12/2026 - 15:01
-A7-ALJ,A350-941,25,Qatar Airways,False,10/12/2026 - 15:01
-D-AIXA,A350-941,74,Lufthansa,False,10/12/2026 - 15:01
-D-AIXQ,A350-941,427,Lufthansa,False,10/12/2026 - 15:01
-D-AIXP,A350-941,390,Lufthansa,False,10/12/2026 - 15:01
-D-AIXL,A350-941,255,Lufthansa,False,10/12/2026 - 15:01
-RA-73154,A350-941,,Aeroflot Russian Airlines,False,10/12/2026 - 15:01
-VN-A894,A350-941,150,Vietnam Airlines,True,10/12/2026 - 15:01
-VN-A891,A350-941,67,Vietnam Airlines,False,10/12/2026 - 15:01
-B-1080,A350-941,,Air China,False,10/12/2026 - 15:01
-9V-SGE,A350-941,,Saudia,False,10/12/2026 - 15:01
-9V-SGC,A350-941,,Singapore Airlines,False,10/12/2026 - 15:01
-G-VJAM,A350-1041,,Virgin Atlantic Airways,False,10/12/2026 - 15:01
-9V-SMG,A350-941,62,Singapore Airlines,False,10/12/2026 - 15:01
-9V-SME,A350-941,41,Singapore Airlines,False,10/12/2026 - 15:01
-9V-SMQ,A350-941,133,Singapore Airlines,False,10/12/2026 - 15:01
-9V-SMR,A350-941,140,Singapore Airlines,False,10/12/2026 - 15:01
-9V-SMV,A350-941,,Singapore Airlines,False,10/12/2026 - 15:01
-9V-SMZ,A350-941,,Singapore Airlines,False,10/12/2026 - 15:01
-G-XWBC,A350-1041,,British Airways,False,10/12/2026 - 15:01
-N519DN,A350-941,588,Delta Air Lines,False,10/12/2026 - 15:01
-N510DN,A350-941,204,Delta Air Lines,True,10/12/2026 - 15:01
-F-HREU,A350-941,5,French Bee,False,10/12/2026 - 15:01
-F-HREY,A350-941,325,French Bee,False,10/12/2026 - 15:01
-N506DN,A350-941,175,Delta Air Lines,True,10/12/2026 - 15:01
-HL7771,A350-941,,Asiana Airlines,False,10/12/2026 - 15:01
-D-AIVC,A350-941,,Lufthansa,False,10/12/2026 - 15:01
+SE-RSD,A350-941,,SAS Airlines,False,10/12/2026 - 19:01
+B-320S,A350-941,,China Southern Airlines,False,10/12/2026 - 19:01
+B-324X,A350-941,,China Eastern Airlines,False,10/12/2026 - 19:01
+G-VEVE,A350-1041,,Virgin Atlantic Airways,False,10/12/2026 - 19:01
+EC-NMZ,A350-941,,Iberia Airlines,False,10/12/2026 - 19:01
+TC-LGE,A350-941,,Turkish Airlines,False,10/12/2026 - 19:01
+TC-LGD,A350-941,,Turkish Airlines,False,10/12/2026 - 19:01
+TC-LGB,A350-941,,Turkish Airlines,False,10/12/2026 - 19:01
+B-326Y,A350-941,,Air China,False,10/12/2026 - 19:01
+G-VRNB,A350-1041,,Virgin Atlantic Airways,False,10/12/2026 - 19:01
+B-LRN,A350-941,85,Cathay Pacific,False,10/12/2026 - 19:01
+B-LRF,A350-941,46,Cathay Pacific,False,10/12/2026 - 19:01
+B-LRS,A350-941,128,Cathay Pacific,False,10/12/2026 - 19:01
+A6-XWA,A350-1041,,Etihad Airways,False,10/12/2026 - 19:01
+OH-LWE,A350-941,23,Finnair,False,10/12/2026 - 19:01
+OH-LWS,A350-941,,Finnair,False,10/12/2026 - 19:01
+OH-LWA,A350-941,18,Finnair,False,10/12/2026 - 19:01
+OH-LWR,A350-941,,Finnair,False,10/12/2026 - 19:01
+9V-SHE,A350-941,,Singapore Airlines,False,10/12/2026 - 19:01
+9V-SHL,A350-941,,Singapore Airlines,False,10/12/2026 - 19:01
+9V-SJA,A350-941,,Singapore Airlines,False,10/12/2026 - 19:01
+9V-SJB,A350-941,,Singapore Airlines,False,10/12/2026 - 19:01
+G-XWBG,A350-1041,432,British Airways,False,10/12/2026 - 19:01
+B-18902,A350-941,57,China Airlines,False,10/12/2026 - 19:01
+B-18901,A350-941,49,China Airlines,False,10/12/2026 - 19:01
+B-18903,A350-941,66,China Airlines,False,10/12/2026 - 19:01
+B-306N,A350-941,,Sichuan Airlines,False,10/12/2026 - 19:01
+B-304N,A350-941,,China Eastern Airlines,False,10/12/2026 - 19:01
+N518DZ,A350-941,580,Delta Air Lines,False,10/12/2026 - 19:01
+B-30CW,A350-941,373,China Eastern Airlines,False,10/12/2026 - 19:01
+HL8359,A350-941,,Asiana Airlines,False,10/12/2026 - 19:01
+B-30FM,A350-941,,China Eastern Airlines,False,10/12/2026 - 19:01
+HL8361,A350-941,,Asiana Airlines,False,10/12/2026 - 19:01
+HL8381,A350-941,,Asiana Airlines,False,10/12/2026 - 19:01
+F-HTYA,A350-941,,Air France,False,10/12/2026 - 19:01
+F-HTYF,A350-941,,Air France,False,10/12/2026 - 19:01
+F-HTYQ,A350-941,,Air France,False,10/12/2026 - 19:01
+B-LRX,A350-941,155,Cathay Pacific,False,10/12/2026 - 19:01
+B-LXB,A350-1041,,Cathay Pacific,False,10/12/2026 - 19:01
+B-LQB,A350-941,337,Cathay Pacific,False,10/12/2026 - 19:01
+B-LXJ,A350-1041,,Cathay Pacific,False,10/12/2026 - 19:01
+B-LQE,A350-941,,Cathay Pacific,False,10/12/2026 - 19:01
+B-LQD,A350-941,,Cathay Pacific,False,10/12/2026 - 19:01
+A7-AOA,A350-1041,409,Qatar Airways,False,10/12/2026 - 19:01
+A7-ALV,A350-941,106,Qatar Airways,False,10/12/2026 - 19:01
+A7-ANK,A350-1041,332,Qatar Airways,False,10/12/2026 - 19:01
+A7-ANF,A350-1041,161,Qatar Airways,False,10/12/2026 - 19:01
+A7-ANG,A350-1041,,Qatar Airways,False,10/12/2026 - 19:01
+A7-ANB,A350-1041,102,Qatar Airways,False,10/12/2026 - 19:01
+A7-ANC,A350-1041,,Qatar Airways,False,10/12/2026 - 19:01
+A7-ANR,A350-1041,,Qatar Airways,False,10/12/2026 - 19:01
+A7-ALP,A350-941,69,Qatar Airways,False,10/12/2026 - 19:01
+A7-ALQ,A350-941,76,Qatar Airways,False,10/12/2026 - 19:01
+HS-THH,A350-941,142,Thai Airways,False,10/12/2026 - 19:01
+HS-THD,A350-941,95,Thai Airways,False,10/12/2026 - 19:01
+HS-THF,A350-941,123,Thai Airways,False,10/12/2026 - 19:01
+HS-THC,A350-941,50,Thai Airways,False,10/12/2026 - 19:01
+HS-THB,A350-941,44,Thai Airways,False,10/12/2026 - 19:01
+A7-ALC,A350-941,9,Qatar Airways,False,10/12/2026 - 19:01
+A7-ALD,A350-941,10,Qatar Airways,False,10/12/2026 - 19:01
+A7-ALB,A350-941,7,Qatar Airways,False,10/12/2026 - 19:01
+A7-AMK,A350-941,,Qatar Airways,False,10/12/2026 - 19:01
+A7-ALJ,A350-941,25,Qatar Airways,False,10/12/2026 - 19:01
+D-AIXB,A350-941,80,Lufthansa,False,10/12/2026 - 19:01
+D-AIXC,A350-941,87,Lufthansa,False,10/12/2026 - 19:01
+D-AIXH,A350-941,184,Lufthansa,False,10/12/2026 - 19:01
+D-AIXG,A350-941,174,Lufthansa,False,10/12/2026 - 19:01
+D-AIXN,A350-941,292,Lufthansa,False,10/12/2026 - 19:01
+N516DN,A350-941,530,Delta Air Lines,False,10/12/2026 - 19:01
+RA-73153,A350-941,,Aeroflot Russian Airlines,False,10/12/2026 - 19:01
+RA-73151,A350-941,,Aeroflot Russian Airlines,False,10/12/2026 - 19:01
+G-VLUX,A350-1041,,Virgin Atlantic Airways,False,10/12/2026 - 19:01
+9V-SMC,A350-941,31,Singapore Airlines,False,10/12/2026 - 19:01
+9V-SMB,A350-941,30,Singapore Airlines,False,10/12/2026 - 19:01
+9V-SMG,A350-941,62,Singapore Airlines,False,10/12/2026 - 19:01
+9V-SMH,A350-941,68,Singapore Airlines,False,10/12/2026 - 19:01
+9V-SME,A350-941,41,Singapore Airlines,False,10/12/2026 - 19:01
+9V-SMF,A350-941,54,Singapore Airlines,False,10/12/2026 - 19:01
+9V-SMI,A350-941,77,Singapore Airlines,False,10/12/2026 - 19:01
+9V-SMP,A350-941,122,Singapore Airlines,False,10/12/2026 - 19:01
+9V-SMQ,A350-941,133,Singapore Airlines,False,10/12/2026 - 19:01
+9V-SMT,A350-941,170,Singapore Airlines,False,10/12/2026 - 19:01
+9V-SMM,A350-941,99,Singapore Airlines,False,10/12/2026 - 19:01
+9V-SMZ,A350-941,,Singapore Airlines,False,10/12/2026 - 19:01
+9M-MAG,A350-941,,Malaysia Airlines,False,10/12/2026 - 19:01
+9M-MAB,A350-941,,Malaysia Airlines,False,10/12/2026 - 19:01
+EC-MXV,A350-941,,Iberia Airlines,False,10/12/2026 - 19:01
+EC-NXD,A350-941,,Iberia Airlines,False,10/12/2026 - 19:01
+HL7579,A350-941,176,Asiana Airlines,False,10/12/2026 - 19:01
+HL7771,A350-941,,Asiana Airlines,True,10/12/2026 - 19:01
+D-AIVC,A350-941,,Lufthansa,False,10/12/2026 - 19:01
